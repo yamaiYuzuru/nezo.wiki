@@ -17,4 +17,6 @@ For windows: Run `npm install -g windows-buildtools` in a administrator Powershe
 ***
 
 If you done, extract all files and run `npm install` wait a moment and all depenedencies will installed.
+
+
 Add your bot token in the index.js and add your discord User ID in the config.json under admins
