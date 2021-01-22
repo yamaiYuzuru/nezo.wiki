@@ -12,7 +12,7 @@ Download Ubuntu: [Node.js Latest v14.x - Debian](https://github.com/yamaiYuzuru/
 
 Download MacOS: [Node.js Latest v14.x](https://nodejs.org/dist/v14.15.4/node-v14.15.4.pkg)
 
-For windows: Run `npm install -g windows-buildtools` in a administrator Powershell (This will help you to install canvacord, sqlite@2.x, canvas-senpai and canvas
+For windows: Run `npm install -g windows-buildtools` in a administrator Powershell (This will help you to install canvacord and more)
 
 ***
 
