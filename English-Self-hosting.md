@@ -20,3 +20,5 @@ If you done, extract all files and run `npm install` wait a moment and all depen
 
 
 Add your bot token in the index.js and add your discord User ID in the config.json under admins
+
+To start the bot: `node index.js`
