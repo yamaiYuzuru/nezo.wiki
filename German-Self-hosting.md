@@ -19,3 +19,5 @@ Wenn du fertig bist, entpacke alle dateien und führe `npm install` aus.
 Dies dauert einen moment bis alles installiert ist.
 
 Nach der Installation setze deinen bot token in der index.js und hinzufüge deinen discord User ID in der config.json im bereich admins.
+
+Zum Starten des Bots `node index.js`
